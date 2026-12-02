@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gadlele FM-1 Firmware</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Three firmwares for the M-VAVE FM-1 by Gadlele: Fantasma, Golana and COSMOS.">
+<meta name="description" content="Four firmwares for the M-VAVE FM-1 by Gadlele: Fantasma, Golana, COSMOS and DICE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Public+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -30,7 +30,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--body); }
-.wrap { max-width: 900px; margin: 0 auto; padding-block: clamp(32px, 7vw, 72px) 40px;
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: clamp(32px, 7vw, 72px) 40px;
         padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 
 header { display: grid; gap: 10px; margin-bottom: clamp(28px, 5vw, 48px); }
@@ -38,8 +38,8 @@ header { display: grid; gap: 10px; margin-bottom: clamp(28px, 5vw, 48px); }
 h1 { font: 700 clamp(40px, 7vw, 68px)/1 var(--display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
 .intro { max-width: 62ch; color: var(--mid); margin: 6px 0 0; }
 
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-@media (max-width: 860px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 1100px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .grid { grid-template-columns: minmax(0, 1fr); max-width: 520px; } }
 
 .fw { display: grid; grid-template-rows: auto 1fr; background: var(--card); border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; min-width: 0; }
@@ -60,6 +60,7 @@ h1 { font: 700 clamp(40px, 7vw, 68px)/1 var(--display); letter-spacing: -.02em; 
 .fantasma { --s: #000408; --a: #3af3ff; --on: #efffff; }
 .golana   { --scr: #081019; --s: #0e1118; --a: #ffb547; --on: #e8e6e1; }
 .cosmos   { --scr: #000000; --s: #06080e; --a: #cfd8ff; --on: #e9ecf5; }
+.dice     { --scr: #000000; --s: #161a24; --a: #f07a9c; --on: #ffb547; }
 .screen img.pixel { image-rendering: pixelated; }
 a.screen { text-decoration: none; transition: filter .15s; }
 a.screen:hover { filter: brightness(1.15); }
@@ -83,7 +84,7 @@ footer a { color: var(--ink); }
   <header>
     <span class="eyebrow">Firmware for the M-VAVE FM-1</span>
     <h1>Gadlele</h1>
-    <p class="intro">Three new instruments for the same small box. Each one replaces the FM-1's firmware, installs from
+    <p class="intro">Four new instruments for the same small box. Each one replaces the FM-1's firmware, installs from
       the browser over USB in Chrome or Edge, and can be tried first in an emulator on its website.</p>
   </header>
 
@@ -133,6 +134,21 @@ footer a { color: var(--ink); }
       </div>
     </article>
 
+    <article class="fw dice">
+      <a class="screen" href="https://gadlele.github.io/dice/" tabindex="-1" aria-hidden="true"><img class="pixel" src="img/dice.gif" alt="DICE's power-on: a die tumbles in, lands on six and its pips light like a sequencer's steps" width="240" height="240"></a>
+      <div class="body">
+        <h2><a href="https://gadlele.github.io/dice/">DICE</a><span class="soon">beta</span></h2>
+        <span class="spec">8 lanes · 560 sounds over WiFi · 64 steps</span>
+        <p>A drum machine that downloads its own sounds: roll the dice for a new kit, lock what you like, roll the rest.</p>
+        <div class="links">
+          <a class="main" href="https://gadlele.github.io/dice/">Website</a>
+          <a href="https://gadlele.github.io/dice/try/">Try it</a>
+          <a href="https://gadlele.github.io/dice/install/">Install</a>
+          <a href="https://github.com/Gadlele/dice">GitHub</a>
+        </div>
+      </div>
+    </article>
+
   </main>
 
   <section class="tip">
@@ -142,7 +158,7 @@ footer a { color: var(--ink); }
   </section>
 
   <footer>
-    <span>All of them come from <a href="https://github.com/hugelton/Felucca">Felucca</a>, under GPL-3.0.</span>
+    <span>All of them come from <a href="https://github.com/hugelton/Felucca">Felucca</a> and <a href="https://github.com/charlesvestal/fm1-base">fm1-base</a>, under GPL-3.0.</span>
     <span>M-VAVE and FM-1 are trademarks of their respective owners.</span>
   </footer>
 </div>
